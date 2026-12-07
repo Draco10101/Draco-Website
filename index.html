@@ -19,6 +19,12 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="DRACO10101 Cyber Lab | Privacy &amp; Technology">
 <meta name="twitter:description" content="Independent technology development, privacy, digital rights and responsible cybersecurity.">
+<meta property="og:locale" content="en_ZA">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"DRACO10101 Cyber Lab","url":"https://draco10101.github.io/Draco-Website/","description":"Independent technology development, privacy, digital rights, defensive cybersecurity and responsible technical learning.","sameAs":["https://github.com/Draco10101","https://www.tiktok.com/@juanclaudedejager","https://www.youtube.com/channel/UCBPoHVF6Adj5oSMk74qdwpA","https://za.linkedin.com/in/juan-claude-de-jager-696a66260"]}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -511,9 +517,9 @@ footer span {
 
 <nav>
 <div class="container nav-inner">
-    <a href="#home" class="logo">DRACO<span>1010</span></a>
+    <a href="#home" class="logo" aria-label="DRACO10101 Cyber Lab home">DRACO<span>10101</span></a>
 
-    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
 
     <div class="nav-links" id="navLinks">
         <a href="#home">Home</a>
@@ -522,6 +528,7 @@ footer span {
         <a href="#projects">Projects</a>
         <a href="#github">GitHub</a>
         <a href="#contact">Contact</a>
+        <a href="https://za.linkedin.com/in/juan-claude-de-jager-696a66260" target="_blank" rel="noopener noreferrer">Widah IT ↗</a>
     </div>
 </div>
 </nav>
@@ -541,14 +548,15 @@ footer span {
     <div class="typing" id="typing"></div>
 
     <p>
-    Independent Technology, Privacy &amp; Cybersecurity Development.
-    Building practical digital tools, strengthening defensive security,
-    and supporting privacy, transparency and responsible technology.
+    Independent technology, privacy and defensive cybersecurity development.
+    DRACO10101 documents practical projects, responsible research and accessible
+    learning. For service-facing IT and website enquiries, visit the separate
+    Widah IT Solutions professional profile.
     </p>
 
     <div class="buttons">
         <a href="#projects" class="btn primary">Explore My Work</a>
-        <a href="#contact" class="btn">Contact Me</a>
+        <a href="#contact" class="btn">Follow the Lab</a>
     </div>
 
 </div>
@@ -561,7 +569,8 @@ footer span {
 
     <p class="section-intro">
     Independent development. Responsible security. Digital rights.
-    Researching, building and improving technology.
+    DRACO10101 is the engineering and learning identity; Widah IT Solutions is
+    the separate service-facing brand.
     </p>
 
     <div class="about-grid">
@@ -712,45 +721,37 @@ footer span {
     <h2 class="section-title">FEATURED <span>PROJECTS</span></h2>
 
     <p class="section-intro">
-    A growing collection of development experiments,
-    practical tools and digital solutions.
+    A selection of public repositories with direct links to their source,
+    documentation and current development status.
     </p>
 
     <div class="projects-grid">
 
-        <div class="project">
+        <article class="project">
             <div class="number">01</div>
-            <h3>Termux Environment Simulator</h3>
-            <p>A Python-based project exploring
-            command-line environments, utilities
-            and interactive terminal experiences.</p>
-            <div class="stack">PYTHON / TERMINAL / LINUX</div>
-        </div>
+            <h3>DRACO Cyber Lab App</h3>
+            <p>An application concept for organising lab learning, technical resources and project work. Repository documentation identifies the current project scope.</p>
+            <div class="stack">ANDROID / APP DEVELOPMENT</div>
+            <p><a href="https://github.com/Draco10101/Draco-Cyber-Lab-App" target="_blank" rel="noopener noreferrer">View source and status ↗</a></p>
+        </article>
 
-        <div class="project">
+        <article class="project">
             <div class="number">02</div>
-            <h3>DRACO Cyber Toolkit</h3>
-            <p>A personal technology environment
-            focused on command-line utilities,
-            scripting and practical development tools.</p>
-            <div class="stack">PYTHON / TERMUX / AUTOMATION</div>
-        </div>
+            <h3>Shizuku API Reference</h3>
+            <p>An Android development reference repository. See the upstream project notes and requirements before integrating any API.</p>
+            <div class="stack">ANDROID / KOTLIN / API</div>
+            <p><a href="https://github.com/Draco10101/Shizuku-API" target="_blank" rel="noopener noreferrer">View repository ↗</a></p>
+        </article>
 
-        <div class="project">
+        <article class="project">
             <div class="number">03</div>
-            <h3>Digital Web Solutions</h3>
-            <p>Website design and digital solutions
-            for personal brands, freelancers
-            and businesses.</p>
+            <h3>DRACO10101 Portfolio</h3>
+            <p>The source for this public portfolio, including the lab profile, public project index and learning resources.</p>
             <div class="stack">HTML / CSS / JAVASCRIPT</div>
-        </div>
+            <p><a href="https://github.com/Draco10101/Draco-Website" target="_blank" rel="noopener noreferrer">View website source ↗</a></p>
+        </article>
 
     </div>
-
-    <p style="color:var(--muted);font-size:12px;margin-top:20px">
-    Project descriptions are portfolio summaries.
-    Add repository links as projects are published.
-    </p>
 
 </div>
 </section>
@@ -814,30 +815,32 @@ footer span {
     <h2 class="section-title">PROJECT <span>CONTACT</span></h2>
 
     <p class="section-intro">
-    For project enquiries, collaboration and responsible security discussions.
-    Public contact channels will be added after they are configured.
+    Follow the connected public channels for labelled DRACO10101 lab updates,
+    technical explainers and project announcements. The same profiles may also
+    carry separately labelled Widah IT Solutions service content.
     </p>
 
     <div class="contact-grid">
 
-        <div class="contact-item">
-            <h3>EMAIL</h3>
-            <p>Private contact channel. Public address not published.</p>
-        </div>
+        <a class="contact-item" href="https://za.linkedin.com/in/juan-claude-de-jager-696a66260" target="_blank" rel="noopener noreferrer">
+            <h3>LINKEDIN</h3><p>Professional announcements and Widah service enquiries ↗</p>
+        </a>
 
-        <div class="contact-item">
-            <h3>SOCIAL CHANNELS</h3>
-            <p>Official social links are not published yet.</p>
-        </div>
+        <a class="contact-item" href="https://www.tiktok.com/@juanclaudedejager" target="_blank" rel="noopener noreferrer">
+            <h3>TIKTOK</h3><p>@juanclaudedejager — short demonstrations and technology tips ↗</p>
+        </a>
 
-        <div class="contact-item">
-            <h3>PROJECT UPDATES</h3>
-            <p>Updates will be shared through verified project channels.</p>
-        </div>
+        <a class="contact-item" href="https://www.youtube.com/channel/UCBPoHVF6Adj5oSMk74qdwpA" target="_blank" rel="noopener noreferrer">
+            <h3>YOUTUBE</h3><p>Project walkthroughs and educational explainers ↗</p>
+        </a>
+
+        <a class="contact-item" href="https://github.com/Draco10101" target="_blank" rel="noopener noreferrer">
+            <h3>GITHUB</h3><p>Public repositories and source documentation ↗</p>
+        </a>
 
         <div class="contact-item">
             <h3>RESPONSIBLE DISCLOSURE</h3>
-            <p>Security reports will use a verified, published reporting channel.</p>
+            <p>Use the public repository issue process for project feedback. No private security-report address is published.</p>
         </div>
 
     </div>
@@ -849,7 +852,7 @@ footer span {
 
 <footer>
     <div class="container">
-        <p>Designed & Built by <span>DRACO1010</span></p>
+        <p>Designed & Built by <span>DRACO10101</span></p>
         <p>DRACO10101 Cyber Lab © <span id="year"></span> | Independent development.</p>
         <p>Technology • Creativity • Innovation</p>
     </div>
@@ -892,12 +895,18 @@ const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
+    const open = navLinks.classList.toggle("active");
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+    menuBtn.textContent = open ? "×" : "☰";
 });
 
 document.querySelectorAll(".nav-links a").forEach(link => {
     link.addEventListener("click", () => {
         navLinks.classList.remove("active");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "Open navigation");
+        menuBtn.textContent = "☰";
     });
 });
 
